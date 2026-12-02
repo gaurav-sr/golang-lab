@@ -4,5 +4,5 @@ type BookStatus string
 
 const (
 	BookStatusAvailable   BookStatus = "Available"
-	BookStatusCheckedOut  BookStatus = "CheckedOut"
+	CheckedOut  BookStatus = "CheckedOut"
 )

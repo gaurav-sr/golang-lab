@@ -35,10 +35,16 @@ func main() {
 		Name: "John Doe",
 	}
 	var TitleService service.TitleService = service.TitleService{}
-	err := TitleService.BorrowBook(book_1.ID, member_1.ID)
+	book, err := TitleService.BorrowBook(book_1, member_1)
 	if err != nil {
 		fmt.Println("Error borrowing book:", err)
 	} else {
 		fmt.Println("Book borrowed successfully")
+		fmt.Println(book)
 	}
+
+	// Public method declared in a service package can be 
+	// called directly without creating an instance of the service
+	var about = service.About()
+	fmt.Println(about)
 }
